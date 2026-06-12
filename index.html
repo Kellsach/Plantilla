@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>El Algoritmo de la Distracción</title>
+
+<link rel="icon" href="favicon.png">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<nav>
+<ul>
+<li><a href="index.html">Inicio</a></li>
+<li><a href="paginas/soluciones.html">Soluciones</a></li>
+<li><a href="paginas/recursos.html">Recursos</a></li>
+</ul>
+</nav>
+
+<div class="slideshow-container">
+
+<div class="slide fade">
+<img src="distraccion.jpg" alt="Distracción">
+</div>
+
+<div class="slide fade">
+<img src="productividad.jpg" alt="Productividad">
+</div>
+
+<div class="slide fade">
+<img src="exito.jpg" alt="Éxito Profesional">
+</div>
+
+</div>
+
+<header>
+
+<h1 id="titulo-principal">
+El Algoritmo de la Distracción y el Éxito Profesional
+</h1>
+
+<h2>
+Recuperando el tiempo creativo en la era digital
+</h2>
+
+</header>
+
+<div class="contenedor">
+
+<div class="card">
+
+<h3>¿Qué es la distracción digital?</h3>
+
+<p>
+Las plataformas digitales y videojuegos modernos utilizan sistemas
+diseñados para captar nuestra atención mediante recompensas,
+notificaciones y progreso constante.
+</p>
+
+<button>Más información</button>
+
+</div>
+
+<div class="card">
+
+<h3>Impacto profesional</h3>
+
+<p>
+El uso excesivo del entretenimiento digital puede limitar el tiempo
+para estudiar, crear proyectos, aprender nuevas tecnologías y
+fortalecer el portafolio profesional.
+</p>
+
+<button>Conocer más</button>
+
+</div>
+
+<div class="card">
+
+<h3>Tiempo creativo</h3>
+
+<p>
+Administrar correctamente nuestro tiempo permite desarrollar
+habilidades, innovar y alcanzar objetivos personales y laborales.
+</p>
+
+<button>Aprender</button>
+
+</div>
+
+</div>
+
+<footer>
+
+<p>Nombre: Kelly Abigail Ajcuc Chaclan</p>
+<p>Curso: Software VI</p>
+<p>Plantilla</p>
+<p>2026</p>
+
+</footer>
+
+<script>
+
+let slideIndex = 0;
+showSlides();
+
+function showSlides(){
+
+let slides = document.getElementsByClassName("slide");
+
+for(let i=0; i<slides.length; i++){
+slides[i].style.display="none";
+}
+
+slideIndex++;
+
+if(slideIndex > slides.length){
+slideIndex = 1;
+}
+
+slides[slideIndex-1].style.display="block";
+
+setTimeout(showSlides,3000);
+
+}
+
+</script>
+
+</body>
+</html>

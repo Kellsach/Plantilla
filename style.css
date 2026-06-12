@@ -1,0 +1,218 @@
+/* =========================
+   ESTILOS GENERALES
+========================= */
+
+body{
+    margin:0;
+    font-family:Arial, Helvetica, sans-serif;
+    background-color:#f5f5f5;
+    color:#333;
+}
+
+/* =========================
+   MENÚ DE NAVEGACIÓN
+========================= */
+
+nav{
+    background-color:#0B2545;
+    padding:15px;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    margin:0;
+    padding:0;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#8ec5ff;
+}
+
+/* =========================
+   ENCABEZADO
+========================= */
+
+header{
+    text-align:center;
+    padding:30px;
+}
+
+#titulo-principal{
+    color:#0B2545;
+    font-size:2.5rem;
+}
+
+header h2{
+    color:#555;
+}
+
+/* =========================
+   SLIDESHOW
+========================= */
+
+.slideshow-container{
+    max-width:1000px;
+    margin:20px auto;
+}
+
+.slide{
+    display:none;
+}
+
+.slide img{
+    width:100%;
+    height:450px;
+    object-fit:cover;
+    border-radius:12px;
+    box-shadow:0px 4px 10px rgba(0,0,0,0.2);
+}
+
+/* =========================
+   CONTENEDOR FLEX
+========================= */
+
+.contenedor{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:20px;
+    padding:20px;
+}
+
+/* =========================
+   TARJETAS
+========================= */
+
+.card{
+    width:300px;
+    background:white;
+    border:1px solid #ddd;
+    border-radius:12px;
+    padding:20px;
+    text-align:center;
+    box-shadow:0px 4px 8px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card h3{
+    color:#0B2545;
+}
+
+.card p{
+    line-height:1.6;
+}
+
+/* =========================
+   BOTONES
+========================= */
+
+button{
+    background-color:#0B2545;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    border-radius:5px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background-color:#1F4DB3;
+}
+
+/* =========================
+   IMAGEN SOLUCIONES
+========================= */
+
+.imagen-solucion{
+    width:100%;
+    text-align:center;
+    margin:30px auto;
+}
+
+.imagen-solucion img{
+    display:block;
+    width:80%;
+    max-width:900px;
+    margin:0 auto;
+    border-radius:12px;
+    box-shadow:0px 4px 12px rgba(0,0,0,0.2);
+}
+
+/* =========================
+   IMAGEN RECURSOS
+========================= */
+
+.imagen-recurso{
+    width:100%;
+    text-align:center;
+    margin:30px auto;
+}
+
+.imagen-recurso img{
+    display:block;
+    width:80%;
+    max-width:900px;
+    margin:0 auto;
+    border-radius:12px;
+    box-shadow:0px 4px 12px rgba(0,0,0,0.2);
+}
+
+/* =========================
+   ENLACES
+========================= */
+
+a{
+    text-decoration:none;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer{
+    background-color:#0B2545;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:768px){
+
+    .slide img{
+        height:250px;
+    }
+
+    .card{
+        width:90%;
+    }
+
+    #titulo-principal{
+        font-size:2rem;
+    }
+
+    .imagen-solucion img,
+    .imagen-recurso img{
+        width:95%;
+    }
+
+}
